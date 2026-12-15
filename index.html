@@ -28,12 +28,17 @@
         </div>
     </div>
 
-    <div class="max-w-2xl w-full bg-white rounded-2xl form-card overflow-hidden transition-all border border-gray-100">
-        <!-- Header com Nova Descrição -->
-        <div class="bg-blue-600 p-8 text-white text-center">
-            <h1 class="text-3xl font-bold tracking-tight">Conecta Mudanças</h1>
-            <p class="text-blue-100 mt-2 text-base opacity-95 font-medium leading-relaxed max-w-md mx-auto">
-                Consultoria especializada na conexão entre profissionais e clientes do setor de mudanças.
+    <div class="max-w-3xl w-full bg-white rounded-2xl form-card overflow-hidden transition-all border border-gray-100">
+        
+        <!-- Imagem de Capa no Início do Site -->
+        <div class="w-full bg-slate-900">
+            <img src="capa-conecta.jpg" alt="Conecta Mudanças - Todos os Serviços" class="w-full h-auto object-cover block">
+        </div>
+
+        <!-- Subtítulo Institucional -->
+        <div class="bg-[#0b2c59] px-6 py-4 text-white text-center border-t-4 border-orange-500">
+            <p class="text-blue-100 text-sm md:text-base font-medium leading-relaxed max-w-xl mx-auto">
+                Consultoria especializada na conexão entre profissionais e clientes do setor de mudanças e serviços para o lar.
             </p>
         </div>
 
@@ -44,16 +49,16 @@
             <div>
                 <label class="block text-sm font-semibold text-gray-700 mb-3 uppercase tracking-wider">Selecione o seu Perfil</label>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <button type="button" onclick="setProfile('profissional')" id="btn-prof" class="flex items-center justify-center p-4 border-2 rounded-xl border-gray-200 hover:border-blue-500 hover:bg-blue-50 transition-all group">
+                    <button type="button" onclick="setProfile('profissional')" id="btn-prof" class="flex items-center justify-center p-4 border-2 rounded-xl border-gray-200 hover:border-blue-600 hover:bg-blue-50 transition-all group">
                         <div class="text-center">
-                            <span class="block text-lg font-bold text-gray-800 group-hover:text-blue-600 transition-all">Profissional</span>
-                            <span class="text-xs text-gray-500">Caminhoneiro, Montador, Ajudante...</span>
+                            <span class="block text-lg font-bold text-gray-800 group-hover:text-blue-700 transition-all">Profissional</span>
+                            <span class="text-xs text-gray-500">Caminhoneiro, Montador, Técnico...</span>
                         </div>
                     </button>
-                    <button type="button" onclick="setProfile('cliente')" id="btn-cli" class="flex items-center justify-center p-4 border-2 rounded-xl border-gray-200 hover:border-blue-500 hover:bg-blue-50 transition-all group">
+                    <button type="button" onclick="setProfile('cliente')" id="btn-cli" class="flex items-center justify-center p-4 border-2 rounded-xl border-gray-200 hover:border-blue-600 hover:bg-blue-50 transition-all group">
                         <div class="text-center">
-                            <span class="block text-lg font-bold text-gray-800 group-hover:text-blue-600 transition-all">Cliente</span>
-                            <span class="text-xs text-gray-500">Preciso de frete ou mudança</span>
+                            <span class="block text-lg font-bold text-gray-800 group-hover:text-blue-700 transition-all">Cliente</span>
+                            <span class="text-xs text-gray-500">Preciso de frete, mudança ou instalação</span>
                         </div>
                     </button>
                 </div>
@@ -64,22 +69,22 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div>
                         <label class="block text-sm font-medium text-gray-600">Nome Completo</label>
-                        <input type="text" id="nome" placeholder="Seu nome" class="mt-1 block w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all">
+                        <input type="text" id="nome" placeholder="Seu nome" class="mt-1 block w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none transition-all">
                     </div>
                     <div>
                         <label class="block text-sm font-medium text-gray-600">Telefone (WhatsApp)</label>
-                        <input type="text" id="telefone" placeholder="(00) 00000-0000" class="mt-1 block w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all">
+                        <input type="text" id="telefone" placeholder="(00) 00000-0000" class="mt-1 block w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none transition-all">
                     </div>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div>
                         <label class="block text-sm font-medium text-gray-600">Cidade</label>
-                        <input type="text" id="cidade" placeholder="Sua cidade" class="mt-1 block w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all">
+                        <input type="text" id="cidade" placeholder="Sua cidade" class="mt-1 block w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none transition-all">
                     </div>
                     <div>
                         <label class="block text-sm font-medium text-gray-600">Estado</label>
-                        <select id="estado" class="mt-1 block w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all cursor-pointer">
+                        <select id="estado" class="mt-1 block w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none transition-all cursor-pointer">
                             <option value="">Selecione...</option>
                             <option value="AC">Acre</option><option value="AL">Alagoas</option><option value="AP">Amapá</option><option value="AM">Amazonas</option><option value="BA">Bahia</option><option value="CE">Ceará</option><option value="DF">Distrito Federal</option><option value="ES">Espírito Santo</option><option value="GO">Goiás</option><option value="MA">Maranhão</option><option value="MT">Mato Grosso</option><option value="MS">Mato Grosso do Sul</option><option value="MG">Minas Gerais</option><option value="PA">Pará</option><option value="PB">Paraíba</option><option value="PR">Paraná</option><option value="PE">Pernambuco</option><option value="PI">Piauí</option><option value="RJ">Rio de Janeiro</option><option value="RN">Rio Grande do Norte</option><option value="RS">Rio Grande do Sul</option><option value="RO">Rondônia</option><option value="RR">Roraima</option><option value="SC">Santa Catarina</option><option value="SP">São Paulo</option><option value="SE">Sergipe</option><option value="TO">Tocantins</option>
                         </select>
@@ -91,27 +96,27 @@
                     <div>
                         <label class="block text-sm font-medium text-gray-700 mb-3">Sua Especialidade (Pode marcar várias)</label>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-500 has-[:checked]:bg-blue-50">
+                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-600 has-[:checked]:bg-blue-50">
                                 <input type="checkbox" name="especialidade" value="Caminhoneiro" class="w-4 h-4 text-blue-600 rounded">
                                 <span class="ml-3 text-sm font-medium text-gray-700">Caminhoneiro</span>
                             </label>
-                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-500 has-[:checked]:bg-blue-50">
+                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-600 has-[:checked]:bg-blue-50">
                                 <input type="checkbox" name="especialidade" value="Montador de Móveis" class="w-4 h-4 text-blue-600 rounded">
                                 <span class="ml-3 text-sm font-medium text-gray-700">Montador de Móveis</span>
                             </label>
-                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-500 has-[:checked]:bg-blue-50">
+                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-600 has-[:checked]:bg-blue-50">
                                 <input type="checkbox" name="especialidade" value="Ajudante de Mudanças" class="w-4 h-4 text-blue-600 rounded">
                                 <span class="ml-3 text-sm font-medium text-gray-700">Ajudante de Mudanças</span>
                             </label>
-                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-500 has-[:checked]:bg-blue-50">
+                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-600 has-[:checked]:bg-blue-50">
                                 <input type="checkbox" name="especialidade" value="Eletricista" class="w-4 h-4 text-blue-600 rounded">
                                 <span class="ml-3 text-sm font-medium text-gray-700">Eletricista</span>
                             </label>
-                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-500 has-[:checked]:bg-blue-50">
+                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-600 has-[:checked]:bg-blue-50">
                                 <input type="checkbox" name="especialidade" value="Encanador" class="w-4 h-4 text-blue-600 rounded">
                                 <span class="ml-3 text-sm font-medium text-gray-700">Encanador</span>
                             </label>
-                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-500 has-[:checked]:bg-blue-50">
+                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-600 has-[:checked]:bg-blue-50">
                                 <input type="checkbox" name="especialidade" value="Instalação e Manutenção de Ar Condicionado" class="w-4 h-4 text-blue-600 rounded">
                                 <span class="ml-3 text-sm font-medium text-gray-700">Instalação e Manutenção de Ar Condicionado</span>
                             </label>
@@ -124,23 +129,35 @@
                     <div>
                         <label class="block text-sm font-medium text-gray-700 mb-3">Serviços Necessários (Pode marcar vários)</label>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-500 has-[:checked]:bg-blue-50">
+                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-600 has-[:checked]:bg-blue-50">
                                 <input type="checkbox" name="servico" value="Frete" class="w-4 h-4 text-blue-600 rounded">
                                 <span class="ml-3 text-sm font-medium text-gray-700">Frete</span>
                             </label>
-                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-500 has-[:checked]:bg-blue-50">
+                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-600 has-[:checked]:bg-blue-50">
                                 <input type="checkbox" name="servico" value="Mudanças" class="w-4 h-4 text-blue-600 rounded">
                                 <span class="ml-3 text-sm font-medium text-gray-700">Mudanças</span>
                             </label>
-                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-500 has-[:checked]:bg-blue-50">
+                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-600 has-[:checked]:bg-blue-50">
                                 <input type="checkbox" name="servico" value="Ajudantes" class="w-4 h-4 text-blue-600 rounded">
                                 <span class="ml-3 text-sm font-medium text-gray-700">Ajudantes</span>
                             </label>
-                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-500 has-[:checked]:bg-blue-50">
+                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-600 has-[:checked]:bg-blue-50">
+                                <input type="checkbox" name="servico" value="Montagem de Móveis" class="w-4 h-4 text-blue-600 rounded">
+                                <span class="ml-3 text-sm font-medium text-gray-700">Montagem de Móveis</span>
+                            </label>
+                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-600 has-[:checked]:bg-blue-50">
+                                <input type="checkbox" name="servico" value="Elétrica" class="w-4 h-4 text-blue-600 rounded">
+                                <span class="ml-3 text-sm font-medium text-gray-700">Elétrica</span>
+                            </label>
+                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-600 has-[:checked]:bg-blue-50">
+                                <input type="checkbox" name="servico" value="Encanamento" class="w-4 h-4 text-blue-600 rounded">
+                                <span class="ml-3 text-sm font-medium text-gray-700">Encanamento</span>
+                            </label>
+                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-600 has-[:checked]:bg-blue-50">
                                 <input type="checkbox" name="servico" value="Consultoria" class="w-4 h-4 text-blue-600 rounded">
                                 <span class="ml-3 text-sm font-medium text-gray-700">Consultoria</span>
                             </label>
-                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-500 has-[:checked]:bg-blue-50 sm:col-span-2">
+                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-600 has-[:checked]:bg-blue-50">
                                 <input type="checkbox" name="servico" value="Instalação e Manutenção de Ar Condicionado" class="w-4 h-4 text-blue-600 rounded">
                                 <span class="ml-3 text-sm font-medium text-gray-700">Instalação e Manutenção de Ar Condicionado</span>
                             </label>
@@ -149,7 +166,7 @@
 
                     <div>
                         <label class="block text-sm font-medium text-gray-700">Descrição da Mudança / Serviço</label>
-                        <textarea id="descricao" rows="3" placeholder="O que você precisa transportar ou instalar?" class="mt-1 block w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all"></textarea>
+                        <textarea id="descricao" rows="3" placeholder="O que você precisa transportar ou instalar?" class="mt-1 block w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none transition-all"></textarea>
                     </div>
                 </div>
 
@@ -185,13 +202,13 @@
             const professionalSection = document.getElementById('professionalSection');
 
             if (profile === 'profissional') {
-                btnProf.classList.add('border-blue-500', 'bg-blue-50', 'ring-2', 'ring-blue-200');
-                btnCli.classList.remove('border-blue-500', 'bg-blue-50', 'ring-2', 'ring-blue-200');
+                btnProf.classList.add('border-blue-600', 'bg-blue-50', 'ring-2', 'ring-blue-200');
+                btnCli.classList.remove('border-blue-600', 'bg-blue-50', 'ring-2', 'ring-blue-200');
                 professionalSection.classList.remove('hidden');
                 clientSection.classList.add('hidden');
             } else {
-                btnCli.classList.add('border-blue-500', 'bg-blue-50', 'ring-2', 'ring-blue-200');
-                btnProf.classList.remove('border-blue-500', 'bg-blue-50', 'ring-2', 'ring-blue-200');
+                btnCli.classList.add('border-blue-600', 'bg-blue-50', 'ring-2', 'ring-blue-200');
+                btnProf.classList.remove('border-blue-600', 'bg-blue-50', 'ring-2', 'ring-blue-200');
                 clientSection.classList.remove('hidden');
                 professionalSection.classList.add('hidden');
             }
