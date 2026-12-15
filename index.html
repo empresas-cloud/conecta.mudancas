@@ -111,6 +111,10 @@
                                 <input type="checkbox" name="especialidade" value="Encanador" class="w-4 h-4 text-blue-600 rounded">
                                 <span class="ml-3 text-sm font-medium text-gray-700">Encanador</span>
                             </label>
+                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-500 has-[:checked]:bg-blue-50">
+                                <input type="checkbox" name="especialidade" value="Instalação e Manutenção de Ar Condicionado" class="w-4 h-4 text-blue-600 rounded">
+                                <span class="ml-3 text-sm font-medium text-gray-700">Instalação e Manutenção de Ar Condicionado</span>
+                            </label>
                         </div>
                     </div>
                 </div>
@@ -119,7 +123,7 @@
                 <div id="clientSection" class="hidden space-y-5 pt-6 border-t border-gray-100">
                     <div>
                         <label class="block text-sm font-medium text-gray-700 mb-3">Serviços Necessários (Pode marcar vários)</label>
-                        <div class="grid grid-cols-2 gap-3">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                             <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-500 has-[:checked]:bg-blue-50">
                                 <input type="checkbox" name="servico" value="Frete" class="w-4 h-4 text-blue-600 rounded">
                                 <span class="ml-3 text-sm font-medium text-gray-700">Frete</span>
@@ -136,12 +140,16 @@
                                 <input type="checkbox" name="servico" value="Consultoria" class="w-4 h-4 text-blue-600 rounded">
                                 <span class="ml-3 text-sm font-medium text-gray-700">Consultoria</span>
                             </label>
+                            <label class="flex items-center p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100 transition-all border border-transparent has-[:checked]:border-blue-500 has-[:checked]:bg-blue-50 sm:col-span-2">
+                                <input type="checkbox" name="servico" value="Instalação e Manutenção de Ar Condicionado" class="w-4 h-4 text-blue-600 rounded">
+                                <span class="ml-3 text-sm font-medium text-gray-700">Instalação e Manutenção de Ar Condicionado</span>
+                            </label>
                         </div>
                     </div>
 
                     <div>
-                        <label class="block text-sm font-medium text-gray-700">Descrição da Mudança</label>
-                        <textarea id="descricao" rows="3" placeholder="O que você precisa transportar?" class="mt-1 block w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all"></textarea>
+                        <label class="block text-sm font-medium text-gray-700">Descrição da Mudança / Serviço</label>
+                        <textarea id="descricao" rows="3" placeholder="O que você precisa transportar ou instalar?" class="mt-1 block w-full px-4 py-3 bg-gray-50 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all"></textarea>
                     </div>
                 </div>
 
@@ -231,7 +239,7 @@
             }
 
             const encodedMessage = encodeURIComponent(message);
-            const whatsappUrl = `https://wa.me/5554996139040?text=${encodedMessage}`;
+            const whatsappUrl = `https://wa.me/5555999697451?text=${encodedMessage}`;
             
             window.open(whatsappUrl, '_blank');
         }
